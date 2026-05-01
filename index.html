@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aleksander Zdrojewski — Front-End Developer & Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- Nav -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">AZ</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact" class="nav-cta">Let's talk →</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="hero">
+
+  <!-- Abstract gradient background -->
+  <div class="hero-gradient-bg">
+    <div class="grad-orb grad-orb-1"></div>
+    <div class="grad-orb grad-orb-2"></div>
+    <div class="grad-orb grad-orb-3"></div>
+    <div class="grad-noise"></div>
+  </div>
+
+  <!-- Centered content (framer-motion-style stagger) -->
+  <div class="hero-center">
+
+    <!-- Badge — item 1 -->
+    <div class="hero-badge hero-item" style="--i:0">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" style="opacity:.7"><path d="M7 1l1.5 3.5L12 5.5 9.5 8l.5 3.5L7 10l-3 1.5.5-3.5L2 5.5l3.5-1z"/></svg>
+      Available for projects — 2026
+    </div>
+
+    <!-- Headline — item 2 -->
+    <h1 class="hero-headline hero-item" style="--i:1">
+      Building digital<br>
+      <em>experiences</em> that<br>
+      feel effortless.
+    </h1>
+
+    <!-- Sub — item 3 -->
+    <p class="hero-sub hero-item" style="--i:2">
+      Front-end developer &amp; designer focused on clean,<br>high-performing interfaces. From Figma to production.
+    </p>
+
+    <!-- Actions — item 4 -->
+    <div class="hero-actions hero-item" style="--i:3">
+      <a href="#projects" class="btn-primary">
+        View work
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h10M7 2l5 5-5 5"/></svg>
+      </a>
+      <a href="#contact" class="btn-ghost">
+        Get in touch →
+      </a>
+    </div>
+
+    <!-- Stats row — item 5 -->
+    <div class="hero-stats hero-item" style="--i:4">
+      <div class="hero-stat">
+        <div class="stat-big">4+</div>
+        <div class="stat-sm">Projects delivered</div>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <div class="stat-big">2+</div>
+        <div class="stat-sm">Years building</div>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <div class="stat-big">100%</div>
+        <div class="stat-sm">Open to collaborate</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Scroll indicator (bottom-center) -->
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+
+</section>
+
+<!-- Marquee -->
+<div class="marquee-section">
+  <div class="marquee-track" id="marquee">
+    <div class="marquee-item">Framer <span>·</span></div>
+    <div class="marquee-item">Figma <span>·</span></div>
+    <div class="marquee-item">HTML & CSS <span>·</span></div>
+    <div class="marquee-item">JavaScript <span>·</span></div>
+    <div class="marquee-item">UI/UX Design <span>·</span></div>
+    <div class="marquee-item">Design Systems <span>·</span></div>
+    <div class="marquee-item">SEO <span>·</span></div>
+    <div class="marquee-item">Accessibility <span>·</span></div>
+    <div class="marquee-item">Framer <span>·</span></div>
+    <div class="marquee-item">Figma <span>·</span></div>
+    <div class="marquee-item">HTML & CSS <span>·</span></div>
+    <div class="marquee-item">JavaScript <span>·</span></div>
+    <div class="marquee-item">UI/UX Design <span>·</span></div>
+    <div class="marquee-item">Design Systems <span>·</span></div>
+    <div class="marquee-item">SEO <span>·</span></div>
+    <div class="marquee-item">Accessibility <span>·</span></div>
+  </div>
+</div>
+
+<!-- About -->
+<section id="about">
+  <div class="about-inner">
+    <div class="about-left">
+      <div class="section-label reveal">Profile</div>
+      <h2 class="about-headline reveal reveal-delay-1">Design meets <em>precision</em> engineering.</h2>
+      <p class="about-body reveal reveal-delay-2">I'm a front-end developer focused on building clean, high-performing interfaces. I care about structure, usability, and creating digital experiences that feel effortless and refined.<br><br>Currently in Semester 3 Front-End Development, building my portfolio and my own agency — Webloom Media.</p>
+      <div class="about-stats reveal reveal-delay-3">
+        <div class="stat-item">
+          <div class="stat-num">4+</div>
+          <div class="stat-label">Projects delivered</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Years of experience</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Client satisfaction</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">∞</div>
+          <div class="stat-label">Attention to detail</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-right">
+      <div class="about-card reveal reveal-delay-1">
+        <div class="card-icon">
+          <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="14" height="14" rx="3"/><path d="M6 9h6M9 6v6"/></svg>
+        </div>
+        <div class="card-title">Structure First</div>
+        <div class="card-body">I start with solid semantic HTML and scalable CSS architecture before touching visual details. Every decision serves a purpose.</div>
+      </div>
+      <div class="about-card reveal reveal-delay-2">
+        <div class="card-icon">
+          <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="7"/><path d="M9 5v4l3 2"/></svg>
+        </div>
+        <div class="card-title">Performance Obsessed</div>
+        <div class="card-body">Fast load times, smooth animations, optimal Lighthouse scores. Users notice the difference even when they can't name it.</div>
+      </div>
+      <div class="about-card reveal reveal-delay-3">
+        <div class="card-icon">
+          <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9c0-3.3 2.7-6 6-6s6 2.7 6 6-2.7 6-6 6"/><path d="M9 12l-3-3 3-3"/></svg>
+        </div>
+        <div class="card-title">End-to-End Thinking</div>
+        <div class="card-body">From Figma prototype to production deployment. I own the full design-to-development pipeline and speak both languages fluently.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+  <div class="inner">
+    <div class="projects-header">
+      <div>
+        <div class="section-label reveal">Selected work</div>
+        <h2 class="projects-headline reveal reveal-delay-1">Recent<br><em>projects.</em></h2>
+      </div>
+      <div class="projects-count reveal reveal-delay-2">04 projects</div>
+    </div>
+
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <div class="project-card reveal" data-project="webloom">
+        <span class="proj-label">Agency · 2025</span>
+        <img class="project-img" src="webloom.avif" alt="Webloom Media" />
+        <div class="project-overlay">
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Framer</span>
+              <span class="tag">Figma</span>
+              <span class="tag">Branding</span>
+            </div>
+            <div class="project-title">Webloom Media</div>
+            <div class="project-desc">Homepage of my branding and website agency.</div>
+          </div>
+        </div>
+        <div class="project-arrow">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12L12 2M5 2h7v7"/></svg>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card reveal reveal-delay-1" data-project="unico">
+        <span class="proj-label">E-commerce · 2025</span>
+        <img class="project-img" src="unico%20food.png" alt="Unico Food" />
+        <div class="project-overlay">
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">WordPress</span>
+              <span class="tag">Figma</span>
+              <span class="tag">CSS</span>
+            </div>
+            <div class="project-title">Unico Food</div>
+            <div class="project-desc">Webshop for a food retailer in Roosendaal.</div>
+          </div>
+        </div>
+        <div class="project-arrow">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12L12 2M5 2h7v7"/></svg>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card reveal reveal-delay-2" data-project="biertje">
+        <span class="proj-label">App concept · 2024</span>
+        <img class="project-img" src="biertje%20mockup%20.png" alt="Biertje" />
+        <div class="project-overlay">
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Figma</span>
+              <span class="tag">UI/UX</span>
+            </div>
+            <div class="project-title">Biertje</div>
+            <div class="project-desc">Social media &amp; tracking app concept for alcohol consumption.</div>
+          </div>
+        </div>
+        <div class="project-arrow">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12L12 2M5 2h7v7"/></svg>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card reveal reveal-delay-3" data-project="momentum">
+        <span class="proj-label">App concept · 2024</span>
+        <img class="project-img" src="momentum%20mockup.png" alt="Momentum" />
+        <div class="project-overlay">
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Figma</span>
+              <span class="tag">UI/UX</span>
+            </div>
+            <div class="project-title">Momentum</div>
+            <div class="project-desc">Fitness &amp; nutrition companion app for health tracking.</div>
+          </div>
+        </div>
+        <div class="project-arrow">
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12L12 2M5 2h7v7"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <div class="inner">
+    <div class="section-label reveal">Toolkit</div>
+    <h2 class="skills-headline reveal reveal-delay-1">The tools that power <em>every build.</em></h2>
+
+    <div class="skills-grid">
+      <div class="skill-item reveal">
+        <div class="skill-icon">
+          <svg viewBox="0 0 16 16" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2h8v5H8L4 2zM4 7h4l4 5H4V7z"/></svg>
+        </div>
+        <div class="skill-num">01</div>
+        <div class="skill-name">Framer</div>
+        <div class="skill-desc">Pixel-perfect web builds with advanced interactions and CMS-driven content.</div>
+      </div>
+      <div class="skill-item reveal reveal-delay-1">
+        <div class="skill-icon">
+          <svg viewBox="0 0 16 16" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="2" width="4" height="4" rx="1"/><rect x="9" y="2" width="4" height="4" rx="1"/><rect x="3" y="8" width="4" height="4" rx="1"/><circle cx="11" cy="10" r="2"/></svg>
+        </div>
+        <div class="skill-num">02</div>
+        <div class="skill-name">Figma</div>
+        <div class="skill-desc">Full design system architecture, auto-layout mastery, and dev handoff.</div>
+      </div>
+      <div class="skill-item reveal reveal-delay-2">
+        <div class="skill-icon">
+          <svg viewBox="0 0 16 16" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4L2 8l3 4M11 4l3 4-3 4"/></svg>
+        </div>
+        <div class="skill-num">03</div>
+        <div class="skill-name">HTML &amp; CSS</div>
+        <div class="skill-desc">Semantic markup, modern layout, and scalable CSS that performs.</div>
+      </div>
+      <div class="skill-item reveal reveal-delay-3">
+        <div class="skill-icon">
+          <svg viewBox="0 0 16 16" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2L4 9h4l-1 5 5-7H8l1-5z"/></svg>
+        </div>
+        <div class="skill-num">04</div>
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-desc">Vanilla JS for interactions, animations, and DOM manipulation.</div>
+      </div>
+      <div class="skill-item reveal reveal-delay-1">
+        <div class="skill-icon">
+          <svg viewBox="0 0 16 16" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5l6-3 6 3-6 3-6-3zM2 8l6 3 6-3M2 11l6 3 6-3"/></svg>
+        </div>
+        <div class="skill-num">05</div>
+        <div class="skill-name">Design Systems</div>
+        <div class="skill-desc">Component libraries, tokens, and scalable visual consistency.</div>
+      </div>
+      <div class="skill-item reveal reveal-delay-2">
+        <div class="skill-icon">
+          <svg viewBox="0 0 16 16" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="7" r="4"/><path d="M11 11l3 3"/><path d="M5 7h4"/></svg>
+        </div>
+        <div class="skill-num">06</div>
+        <div class="skill-name">SEO &amp; Accessibility</div>
+        <div class="skill-desc">Semantic HTML, WCAG compliance, and search performance optimization.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA / Contact -->
+<section id="contact">
+  <p class="cta-eyebrow reveal">Ready to build something?</p>
+  <h2 class="cta-headline reveal reveal-delay-1">Let's create<br><em>together.</em></h2>
+
+  <div class="cta-actions reveal reveal-delay-2">
+    <a href="mailto:aleksdotz@gmail.com" class="btn-primary">
+      Send a message
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h10M7 2l5 5-5 5"/></svg>
+    </a>
+    <a href="mailto:aleksdotz@gmail.com" class="btn-ghost">aleksdotz@gmail.com</a>
+  </div>
+
+  <p class="cta-meta reveal reveal-delay-3">Based in the Netherlands · Available globally</p>
+
+  <div class="cta-links reveal reveal-delay-4" style="margin-top:32px;">
+    <a href="https://www.linkedin.com/in/aleks-zdrojewski-8967b9397/" class="cta-link" target="_blank">
+      LinkedIn
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M1 11L11 1M4 1h7v7"/></svg>
+    </a>
+    <a href="https://github.com/aleksdotz/" class="cta-link" target="_blank">
+      GitHub
+      <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M1 11L11 1M4 1h7v7"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <span class="footer-logo">Aleksander Zdrojewski</span>
+  <span class="footer-copy">© 2026 — All rights reserved</span>
+</footer>
+
+<!-- Project Overlay Drawer -->
+<div id="proj-overlay" aria-hidden="true">
+  <div class="proj-backdrop"></div>
+  <div class="proj-panel" role="dialog" aria-modal="true">
+    <button class="proj-close" aria-label="Close project">
+      <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M1 1l12 12M13 1L1 13"/></svg>
+    </button>
+    <div class="proj-panel-img-wrap">
+      <img class="proj-panel-img" src="" alt="">
+    </div>
+    <div class="proj-panel-content">
+      <span class="proj-panel-label"></span>
+      <h2 class="proj-panel-title"></h2>
+      <div class="proj-panel-tags"></div>
+      <div class="proj-panel-divider"></div>
+      <p class="proj-panel-desc"></p>
+      <p class="proj-panel-detail"></p>
+      <a class="proj-panel-link" href="#" target="_blank" rel="noopener noreferrer">
+        Visit site
+        <svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12L12 1M4.5 1H12v7.5"/></svg>
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
