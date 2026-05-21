@@ -21,6 +21,7 @@
     <ul class="nav-links">
       <li><a href="#about">About</a></li>
       <li><a href="#projects">Work</a></li>
+      <li><a href="#pricing">Pricing</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#contact" class="nav-cta">Let's talk →</a></li>
     </ul>
@@ -30,36 +31,28 @@
 <!-- Hero -->
 <section id="hero">
 
-  <!-- Abstract gradient background -->
-  <div class="hero-gradient-bg">
-    <div class="grad-orb grad-orb-1"></div>
-    <div class="grad-orb grad-orb-2"></div>
-    <div class="grad-orb grad-orb-3"></div>
-    <div class="grad-noise"></div>
+  <div class="hero-bg">
+    <img src="Hero Image Aleks.png" alt="" class="hero-bg-img">
+    <div class="hero-bg-overlay"></div>
   </div>
 
-  <!-- Centered content (framer-motion-style stagger) -->
   <div class="hero-center">
 
-    <!-- Badge — item 1 -->
     <div class="hero-badge hero-item" style="--i:0">
       <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" style="opacity:.7"><path d="M7 1l1.5 3.5L12 5.5 9.5 8l.5 3.5L7 10l-3 1.5.5-3.5L2 5.5l3.5-1z"/></svg>
       Available for projects — 2026
     </div>
 
-    <!-- Headline — item 2 -->
     <h1 class="hero-headline hero-item" style="--i:1">
       Building digital<br>
       <em>experiences</em> that<br>
       feel effortless.
     </h1>
 
-    <!-- Sub — item 3 -->
     <p class="hero-sub hero-item" style="--i:2">
       Front-end developer &amp; designer focused on clean,<br>high-performing interfaces. From Figma to production.
     </p>
 
-    <!-- Actions — item 4 -->
     <div class="hero-actions hero-item" style="--i:3">
       <a href="#projects" class="btn-primary">
         View work
@@ -70,7 +63,6 @@
       </a>
     </div>
 
-    <!-- Stats row — item 5 -->
     <div class="hero-stats hero-item" style="--i:4">
       <div class="hero-stat">
         <div class="stat-big">4+</div>
@@ -90,7 +82,6 @@
 
   </div>
 
-  <!-- Scroll indicator (bottom-center) -->
   <div class="hero-scroll">
     <span>Scroll</span>
     <div class="scroll-line"></div>
@@ -126,49 +117,82 @@
     <div class="about-left">
       <div class="section-label reveal">Profile</div>
       <h2 class="about-headline reveal reveal-delay-1">Design meets <em>precision</em> engineering.</h2>
-      <p class="about-body reveal reveal-delay-2">I'm a front-end developer focused on building clean, high-performing interfaces. I care about structure, usability, and creating digital experiences that feel effortless and refined.<br><br>Currently in Semester 3 Front-End Development, building my portfolio and my own agency — Webloom Media.</p>
-      <div class="about-stats reveal reveal-delay-3">
-        <div class="stat-item">
-          <div class="stat-num">4+</div>
-          <div class="stat-label">Projects delivered</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-num">2</div>
-          <div class="stat-label">Years of experience</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-num">100%</div>
-          <div class="stat-label">Client satisfaction</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-num">∞</div>
-          <div class="stat-label">Attention to detail</div>
-        </div>
+      <p class="about-body reveal reveal-delay-2">Currently building Webloom Media — my own web design agency — while studying Front-End Development at Fontys (Semester 3). I take on real client projects, design in Figma, and build in Framer. When I'm not in front of a screen, you'll find me experimenting in the kitchen or slowly working through 80s guitar solos one bend at a time.</p>
+    </div>
+    <div class="about-right">
+      <div class="about-photo-wrap reveal reveal-delay-2">
+        <img src="aleks.jpg" alt="Aleksander Zdrojewski" class="about-photo">
       </div>
     </div>
+  </div>
+  <div class="about-cards-row">
+    <div class="about-card reveal">
+      <div class="card-icon">
+        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="14" height="14" rx="3"/><path d="M6 9h6M9 6v6"/></svg>
+      </div>
+      <div class="card-title">Structure First</div>
+      <div class="card-body">I start with solid semantic HTML and scalable CSS architecture before touching visual details. Every decision serves a purpose.</div>
+    </div>
+    <div class="about-card reveal reveal-delay-1">
+      <div class="card-icon">
+        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="7"/><path d="M9 5v4l3 2"/></svg>
+      </div>
+      <div class="card-title">Performance Obsessed</div>
+      <div class="card-body">Fast load times, smooth animations, optimal Lighthouse scores. Users notice the difference even when they can't name it.</div>
+    </div>
+    <div class="about-card reveal reveal-delay-2">
+      <div class="card-icon">
+        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9c0-3.3 2.7-6 6-6s6 2.7 6 6-2.7 6-6 6"/><path d="M9 12l-3-3 3-3"/></svg>
+      </div>
+      <div class="card-title">End-to-End Thinking</div>
+      <div class="card-body">From Figma prototype to production deployment. I own the full design-to-development pipeline and speak both languages fluently.</div>
+    </div>
+  </div>
+</section>
 
-    <div class="about-right">
-      <div class="about-card reveal reveal-delay-1">
-        <div class="card-icon">
-          <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="14" height="14" rx="3"/><path d="M6 9h6M9 6v6"/></svg>
+<!-- Currently Doing -->
+<section id="currently-doing">
+  <div class="inner">
+    <div class="section-label reveal">Right now</div>
+    <h2 class="doing-headline reveal reveal-delay-1">What keeps me <em>busy.</em></h2>
+    <div class="doing-list">
+
+      <div class="doing-item reveal">
+        <span class="doing-num">01</span>
+        <div class="doing-body">
+          <div class="doing-title">Building Webloom</div>
+          <div class="doing-desc">Turning my branding agency from an idea into a real business — client work, identity design, and live web builds.</div>
         </div>
-        <div class="card-title">Structure First</div>
-        <div class="card-body">I start with solid semantic HTML and scalable CSS architecture before touching visual details. Every decision serves a purpose.</div>
+        <span class="doing-tag">In progress</span>
       </div>
-      <div class="about-card reveal reveal-delay-2">
-        <div class="card-icon">
-          <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="7"/><path d="M9 5v4l3 2"/></svg>
+
+      <div class="doing-item reveal reveal-delay-1">
+        <span class="doing-num">02</span>
+        <div class="doing-body">
+          <div class="doing-title">Studying Front-End Development at Fontys</div>
+          <div class="doing-desc">Semester 3 — building real projects, learning the craft, and figuring out what kind of developer I want to be.</div>
         </div>
-        <div class="card-title">Performance Obsessed</div>
-        <div class="card-body">Fast load times, smooth animations, optimal Lighthouse scores. Users notice the difference even when they can't name it.</div>
+        <span class="doing-tag">Semester 3</span>
       </div>
-      <div class="about-card reveal reveal-delay-3">
-        <div class="card-icon">
-          <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9c0-3.3 2.7-6 6-6s6 2.7 6 6-2.7 6-6 6"/><path d="M9 12l-3-3 3-3"/></svg>
+
+      <div class="doing-item reveal reveal-delay-2">
+        <span class="doing-num">03</span>
+        <div class="doing-body">
+          <div class="doing-title">Learning To Cook</div>
+          <div class="doing-desc">Experimenting in the kitchen — turns out applying design thinking to recipes isn't that different from UI work.</div>
         </div>
-        <div class="card-title">End-to-End Thinking</div>
-        <div class="card-body">From Figma prototype to production deployment. I own the full design-to-development pipeline and speak both languages fluently.</div>
+        <span class="doing-tag">Getting there</span>
       </div>
+
+      <div class="doing-item reveal reveal-delay-3">
+        <span class="doing-num">04</span>
+        <div class="doing-body">
+          <div class="doing-title">Trying to master 80s metal guitar solos</div>
+          <div class="doing-desc">Slash, Van Halen, Randy Rhoads — slowly working my way through the classics. One bend at a time.</div>
+        </div>
+        <span class="doing-tag">Pain &amp; joy</span>
+      </div>
+
     </div>
   </div>
 </section>
@@ -185,9 +209,12 @@
     </div>
 
     <div class="projects-grid">
-      <!-- Project 1 -->
+      <!-- Project 1 — Live Website -->
       <div class="project-card reveal" data-project="webloom">
         <span class="proj-label">Agency · 2025</span>
+        <span class="proj-live-badge">
+          <span class="live-dot"></span> Live Website
+        </span>
         <img class="project-img" src="webloom.avif" alt="Webloom Media" />
         <div class="project-overlay">
           <div class="project-info">
@@ -197,17 +224,21 @@
               <span class="tag">Branding</span>
             </div>
             <div class="project-title">Webloom Media</div>
-            <div class="project-desc">Homepage of my branding and website agency.</div>
+            <div class="project-desc">I didn't want to just freelance. I wanted to build a brand. So I built Webloom.</div>
           </div>
         </div>
-        <div class="project-arrow">
-          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12L12 2M5 2h7v7"/></svg>
-        </div>
+        <a class="proj-open-btn" href="https://webloommedia.nl" target="_blank" rel="noopener noreferrer">
+          Open site
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 11L11 1M4 1h7v7"/></svg>
+        </a>
       </div>
 
-      <!-- Project 2 -->
+      <!-- Project 2 — Live Website -->
       <div class="project-card reveal reveal-delay-1" data-project="unico">
         <span class="proj-label">E-commerce · 2025</span>
+        <span class="proj-live-badge">
+          <span class="live-dot"></span> Live Website
+        </span>
         <img class="project-img" src="unico%20food.png" alt="Unico Food" />
         <div class="project-overlay">
           <div class="project-info">
@@ -217,17 +248,19 @@
               <span class="tag">CSS</span>
             </div>
             <div class="project-title">Unico Food</div>
-            <div class="project-desc">Webshop for a food retailer in Roosendaal.</div>
+            <div class="project-desc">A beloved local retailer — but no online presence. I built them a webshop that felt like their store.</div>
           </div>
         </div>
-        <div class="project-arrow">
-          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12L12 2M5 2h7v7"/></svg>
-        </div>
+        <a class="proj-open-btn" href="https://unico-food.nl/" target="_blank" rel="noopener noreferrer">
+          Open site
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 11L11 1M4 1h7v7"/></svg>
+        </a>
       </div>
 
-      <!-- Project 3 -->
+      <!-- Project 3 — App Concept -->
       <div class="project-card reveal reveal-delay-2" data-project="biertje">
         <span class="proj-label">App concept · 2024</span>
+        <span class="proj-concept-badge">Concept / Design</span>
         <img class="project-img" src="biertje%20mockup%20.png" alt="Biertje" />
         <div class="project-overlay">
           <div class="project-info">
@@ -236,7 +269,7 @@
               <span class="tag">UI/UX</span>
             </div>
             <div class="project-title">Biertje</div>
-            <div class="project-desc">Social media &amp; tracking app concept for alcohol consumption.</div>
+            <div class="project-desc">Students track everything. Nobody tracks beers. So I designed an app that does — playfully.</div>
           </div>
         </div>
         <div class="project-arrow">
@@ -244,9 +277,10 @@
         </div>
       </div>
 
-      <!-- Project 4 -->
+      <!-- Project 4 — App Concept -->
       <div class="project-card reveal reveal-delay-3" data-project="momentum">
         <span class="proj-label">App concept · 2024</span>
+        <span class="proj-concept-badge">Concept / Design</span>
         <img class="project-img" src="momentum%20mockup.png" alt="Momentum" />
         <div class="project-overlay">
           <div class="project-info">
@@ -255,11 +289,117 @@
               <span class="tag">UI/UX</span>
             </div>
             <div class="project-title">Momentum</div>
-            <div class="project-desc">Fitness &amp; nutrition companion app for health tracking.</div>
+            <div class="project-desc">Three apps to track one workout felt wrong. Momentum is one focused fitness companion.</div>
           </div>
         </div>
         <div class="project-arrow">
           <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12L12 2M5 2h7v7"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section id="pricing">
+  <div class="inner">
+    <div class="section-label reveal">Pricing</div>
+    <h2 class="pricing-headline reveal reveal-delay-1">Websites that fit your <em>budget.</em></h2>
+    <p class="pricing-intro reveal reveal-delay-2">I mainly work on smaller to medium-sized projects — from simple one-pagers to fully custom builds. Most projects are ready within 2–4 weeks, without bloated agency costs or drawn-out timelines.</p>
+    <div class="pricing-grid">
+
+      <div class="pricing-card reveal">
+        <div class="pricing-top">
+          <div class="pricing-tier">One Pager</div>
+          <div class="pricing-price">From <strong>€499</strong></div>
+        </div>
+        <p class="pricing-desc">A clean, focused single-page site — perfect for freelancers, portfolios, events, or anyone who needs a strong online presence, fast.</p>
+        <ul class="pricing-list">
+          <li>Single page layout</li>
+          <li>Mobile responsive</li>
+          <li>Contact form</li>
+          <li>Basic SEO setup</li>
+          <li>Delivered in ~1 week</li>
+        </ul>
+        <a href="#contact" class="pricing-cta">Get a quote →</a>
+      </div>
+
+      <div class="pricing-card pricing-card--featured reveal reveal-delay-1">
+        <div class="pricing-top">
+          <div class="pricing-tier">Standard Website</div>
+          <div class="pricing-price">From <strong>€999</strong></div>
+        </div>
+        <p class="pricing-desc">A multi-page site for small businesses, brands, or services — with a clear structure and a polished, custom design.</p>
+        <ul class="pricing-list">
+          <li>Up to 5 pages</li>
+          <li>Custom design in Framer</li>
+          <li>Mobile responsive</li>
+          <li>SEO optimised</li>
+          <li>Delivered in 2–3 weeks</li>
+        </ul>
+        <a href="#contact" class="pricing-cta pricing-cta--dark">Get a quote →</a>
+      </div>
+
+      <div class="pricing-card reveal reveal-delay-2">
+        <div class="pricing-top">
+          <div class="pricing-tier">Fully Custom</div>
+          <div class="pricing-price">From <strong>€1,999</strong></div>
+        </div>
+        <p class="pricing-desc">Tailored from scratch — unique layouts, custom interactions, and a site built entirely around your brand and goals.</p>
+        <ul class="pricing-list">
+          <li>Unlimited pages</li>
+          <li>Custom animations &amp; interactions</li>
+          <li>CMS integration</li>
+          <li>Full design system</li>
+          <li>Delivered in 3–4 weeks</li>
+        </ul>
+        <a href="#contact" class="pricing-cta">Get a quote →</a>
+      </div>
+
+    </div>
+    <p class="pricing-note reveal reveal-delay-3">All prices are starting points — the final quote depends on the scope of your project. <a href="#contact">Let's talk</a> to get an exact estimate.</p>
+  </div>
+</section>
+
+<!-- Why Framer -->
+<section id="why-framer">
+  <div class="inner">
+    <div class="section-label reveal">My approach</div>
+    <h2 class="framer-headline reveal reveal-delay-1">Why I build with <em>Framer.</em></h2>
+    <div class="framer-layout">
+      <div class="framer-text reveal reveal-delay-2">
+        <p>You might be wondering: what even is Framer? In short — it's the tool I use to design and build your website at the same time, without the usual back-and-forth between a designer and a developer.</p>
+        <p>Traditional web projects often involve two separate phases: first a designer creates the visuals, then a developer tries to build it. Things get lost in translation, timelines stretch, and costs add up. With Framer, I handle both in one place — what you see in the design is exactly what ends up live on the web.</p>
+        <p>The result is faster delivery, a lower price, and a website that looks and performs exactly as intended.</p>
+      </div>
+      <div class="framer-benefits reveal reveal-delay-3">
+        <div class="framer-benefit">
+          <div class="framer-benefit-num">01</div>
+          <div class="framer-benefit-body">
+            <div class="framer-benefit-title">Fast delivery</div>
+            <div class="framer-benefit-desc">Design and build happen simultaneously — most projects are done in 1–4 weeks, not months.</div>
+          </div>
+        </div>
+        <div class="framer-benefit">
+          <div class="framer-benefit-num">02</div>
+          <div class="framer-benefit-body">
+            <div class="framer-benefit-title">Easy to update</div>
+            <div class="framer-benefit-desc">After delivery, you can edit your own text and images without needing to call a developer every time.</div>
+          </div>
+        </div>
+        <div class="framer-benefit">
+          <div class="framer-benefit-num">03</div>
+          <div class="framer-benefit-body">
+            <div class="framer-benefit-title">Looks exactly right</div>
+            <div class="framer-benefit-desc">Smooth animations and hover effects come built in — no extra coding, no compromises on the design.</div>
+          </div>
+        </div>
+        <div class="framer-benefit">
+          <div class="framer-benefit-num">04</div>
+          <div class="framer-benefit-body">
+            <div class="framer-benefit-title">Fast on every device</div>
+            <div class="framer-benefit-desc">Framer generates highly optimised, lightning-fast websites that look great on mobile and desktop alike.</div>
+          </div>
         </div>
       </div>
     </div>
@@ -358,7 +498,7 @@
   <span class="footer-copy">© 2026 — All rights reserved</span>
 </footer>
 
-<!-- Project Overlay Drawer -->
+<!-- Project Overlay — Full Screen -->
 <div id="proj-overlay" aria-hidden="true">
   <div class="proj-backdrop"></div>
   <div class="proj-panel" role="dialog" aria-modal="true">
