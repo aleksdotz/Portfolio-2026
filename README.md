@@ -1,6 +1,6 @@
 # Aleksander's Portfolio — Webloom Media
 
-Personal portfolio and freelance services website for Aleksander, a front-end developer and designer based in the Netherlands. Built as a hand-crafted, zero-dependency site to showcase projects, skills, and web design packages.
+Personal portfolio and freelance services website for Aleksander, a front-end developer and designer based in the Netherlands. 
 
 ## Live Sections
 
